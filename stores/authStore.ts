@@ -6,7 +6,7 @@ const TOKEN_KEY = "focusr_auth_token";
 interface AuthState {
   token: string | null;
   isHydrated: boolean;
-  setToken: (token: string) => Promise<void>;
+  setAuth: (token: string) => Promise<void>;
   clearAuth: () => Promise<void>;
   hydrate: () => Promise<void>;
 }
@@ -15,7 +15,7 @@ export const useAuthStore = create<AuthState>((set) => ({
   token: null,
   isHydrated: false,
 
-  setToken: async (token: string) => {
+  setAuth: async (token: string) => {
     await SecureStore.setItemAsync(TOKEN_KEY, token);
     set({ token });
   },

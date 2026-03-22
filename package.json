@@ -29,6 +29,9 @@
     "tailwindcss": "^3.3.5",
     "zustand": "^4.5.4",
     "axios": "^1.7.2",
+    "react-hook-form": "^7.52.2",
+    "@hookform/resolvers": "^3.9.0",
+    "zod": "^3.23.8",
     "@react-navigation/bottom-tabs": "^6.5.11",
     "@react-navigation/native": "^6.1.17"
   },
